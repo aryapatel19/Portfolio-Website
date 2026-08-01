@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration Page</h2>
+    
+    <form action="submit.php" method="post">
+        
+        <!-- Enrollment No -->
+        <label for="enroll">Enrollment No:</label>
+        <input type="text" id="enroll" name="enroll"><br><br>
+        
+        <!-- Password -->
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass"><br><br>
+        
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        
+        <!-- Department -->
+        <label for="dept">Department:</label>
+        <select id="dept" name="dept">
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="eee">EEE</option>
+            <option value="mech">Mechanical</option>
+            <option value="civil">Civil</option>
+        </select><br><br>
+        
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other<br><br>
+        
+        <!-- Hobby -->
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <input type="checkbox" name="hobby" value="traveling"> Traveling<br><br>
+        
+        <!-- Address -->
+        <label for="addr">Address:</label><br>
+        <textarea id="addr" name="addr" rows="4" cols="40"></textarea><br><br>
+        
+        <!-- Submit Button -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+        
+    </form>
+</body>
+</html>
